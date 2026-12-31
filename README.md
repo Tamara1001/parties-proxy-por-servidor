@@ -1,3 +1,14 @@
+# Parties 3.2.18, versión modificada para Velocity
+
+**Modified version of [Parties](https://github.com/AlessioDP/Parties) by AlessioDP. Not the official plugin.**
+Modificada el 30 y el 31/12/2026. No es el plugin oficial y su autor no da soporte de esta versión.
+
+Qué cambia y cómo compilarla: [MODIFICACIONES.md](MODIFICACIONES.md). Licencia: [AGPL-3.0](LICENSE). Se entrega sin garantía.
+
+El README original sigue abajo.
+
+---
+
 <p align="center"><img src="logo.png"></p>
 
 # Parties

@@ -80,7 +80,7 @@
 		<dev.mockito>5.23.0</dev.mockito>
 		<dev.junit>5.9.1</dev.junit>
 		
-		<libs.adpcore>1.8.10</libs.adpcore>
+		<libs.adpcore>1.8.10-modificado</libs.adpcore>
 		<libs.api.spigot>26.1-R0.1-SNAPSHOT</libs.api.spigot>
 		<libs.api.bungeecord>1.21-R0.4-SNAPSHOT</libs.api.bungeecord>
 		<libs.api.velocity>3.5.0-SNAPSHOT</libs.api.velocity>

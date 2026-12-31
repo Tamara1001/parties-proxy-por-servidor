@@ -3,7 +3,7 @@
   <parent>
     <artifactId>core</artifactId>
     <groupId>com.alessiodp.core</groupId>
-    <version>1.8.10</version>
+    <version>1.8.10-modificado</version>
   </parent>
   <modelVersion>4.0.0</modelVersion>
   <artifactId>core-bungeecord</artifactId>
@@ -59,7 +59,7 @@
     <dependency>
       <groupId>com.alessiodp.core</groupId>
       <artifactId>core-common</artifactId>
-      <version>1.8.10</version>
+      <version>1.8.10-modificado</version>
       <scope>compile</scope>
     </dependency>
     <dependency>
@@ -77,7 +77,7 @@
     <dependency>
       <groupId>org.projectlombok</groupId>
       <artifactId>lombok</artifactId>
-      <version>1.18.24</version>
+      <version>1.18.44</version>
       <scope>provided</scope>
     </dependency>
   </dependencies>
