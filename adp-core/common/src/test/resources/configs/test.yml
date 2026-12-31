@@ -1,0 +1,14 @@
+# Comment
+this:
+  is:
+    # Another comment
+    a-test: true
+    b-test: false
+    c-test: false
+  # Just another comment
+  not-a-test: "test"
+  parameterized-list-double:
+    - 10
+    - 20.0
+dont-edit-this:
+  version: 1
